@@ -1,16 +1,30 @@
-## Hi there 👋
+# Leandro Roisenberg
 
-<!--
-**leaberg69/leaberg69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CEO - LRI Automação Industrial
 
-Here are some ideas to get you started:
+Industrial Networking • Embedded Systems • STM32 • Modbus • Industrial Ethernet • IIoT • Cybersecurity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+
+- AEM Utility
+- AEM Hub
+- Industrial Gateways
+- IRD.Net Networking Products
+- Mean Well Brasil
+
+## Technologies
+
+- STM32
+- C/C++
+- Python
+- Modbus RTU/TCP
+- MQTT
+- TLS
+- Ethernet
+- Linux
+
+## Websites
+
+- https://www.lri.com.br
+- https://aem.lri.com.br
+- https://www.meanwellbrasil.com.br
